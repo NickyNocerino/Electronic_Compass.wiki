@@ -6,6 +6,9 @@ Author: Nicky Nocerino
 # Project Overview
 The goal of this project Is to create an programmable electronic compass that will always point at the desired Lattitde/Longitude coordinates. This is done by using the Xilinx PYNQ Board to control the Grove IMU 9DOF v2.0 chip and web scraping freegeoip.net to find the current board's current location based on IP address. The desired direction is then conveyed to the user Via LEDs.
 
+# Why PYYNQ?
+The PYNQ board, due to its Python programming and overlay system which gives us access to the MicroBlaze Microprocessors, has an ability to implement higher and lower level processes together. Using the PYNQ board, Webscraping, something usually reserved for higher level boards that can run python like a raspberry pi, and interfacing with the Grove IMU, usually done with lower level boards like the Arduino, can be handled together directly. For this reason the PYNQ board was an ideal choice for this project.
+
 # Necessary Components
 * Xilinx PYNQ Board with PMOD Grove Adapter and Shield
 * Grove IMU 9DOF v2.0
