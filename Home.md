@@ -152,7 +152,7 @@ led2.write(0)
 
 2. if you don't have Beautiful Soup installed on your PYNQ Board, install the Beautiful Soup Python Library, instructions for how to install this Library can be found [here](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
 
-3. Assemble your circuit, a diagram can be found here
+3. Assemble your circuit, images to help with setup can be found [here](https://github.com/NickyNocerino/Electronic_Compass/wiki/Set-up)
 
 4. Run your desired build, being sure to run every cell in order, addition instructions dependent on the build can be found in the Markdown of the NoteBook
 
