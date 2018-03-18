@@ -27,7 +27,7 @@ The Grove IMU 9DOF v2.0 has a 3 axis magnetometer which in this project we are u
 
 **2. Webscraping**
 
-Utilizing the PYNQ Board's Python capabilities we are able to utilize  pre-existing Webscraping libraries, in this instance, the Python Library  Beautiful Soup. This library allows us to Download the HTML of a desired website onto our PYNQ board, and then parse the information we want from the HTML. For the purposes of this project we will be using freegeoip.net to acquire the Latitude/Longitude coordinates associated with our IP address.
+Utilizing the PYNQ Board's Python capabilities we are able to utilize  pre-existing Webscraping libraries, in this instance, the Python Library  Beautiful Soup. This library allows us to Download the HTML of a desired website onto our PYNQ board, and then parse the information we want from the HTML. For the purposes of this project we will be using freegeoip.net to acquire the Latitude/Longitude coordinates associated with our IP address. A demo of webscraping in action can be found [here](https://www.youtube.com/watch?v=mDyNd1BParo) 
 
 **3. LEDs**
 
